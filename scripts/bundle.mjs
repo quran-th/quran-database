@@ -8,6 +8,16 @@ import { fileURLToPath } from 'node:url'
 import { parseArgs } from 'node:util'
 import { readCanonicalText } from './convert.mjs'
 
+const compareVersions = (a, b) => {
+  const pa = a.split('.').map(Number)
+  const pb = b.split('.').map(Number)
+  for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
+    const d = (pa[i] ?? 0) - (pb[i] ?? 0)
+    if (d !== 0) return d
+  }
+  return 0
+}
+
 export function bundle(rootDir, outDir, requestedVersion) {
   const slugs = readdirSync(join(rootDir, 'data'))
     .filter((name) => name.endsWith('.meta.json'))
@@ -15,9 +25,9 @@ export function bundle(rootDir, outDir, requestedVersion) {
     .sort()
   if (slugs.length === 0) throw new Error(`no data/<slug>.meta.json found under ${rootDir}`)
   const metas = slugs.map((slug) => JSON.parse(readFileSync(join(rootDir, 'data', `${slug}.meta.json`), 'utf8')))
-  const versions = [...new Set(metas.map((meta) => meta.version))]
-  if (versions.length !== 1) throw new Error(`meta.json versions differ: ${versions.join(', ')}`)
-  const [version] = versions
+  // A release may update only some sources; each meta.json keeps the version its source last changed in,
+  // and the bundle is named after the newest one.
+  const version = metas.map((meta) => meta.version).sort(compareVersions).at(-1)
   if (requestedVersion && requestedVersion !== version) throw new Error(`data/ is at ${version}, not ${requestedVersion}`)
   const target = join(outDir, `quran-database-${version}`)
   rmSync(target, { recursive: true, force: true })
