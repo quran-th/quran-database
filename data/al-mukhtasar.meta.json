@@ -7,11 +7,11 @@
     "author": "ศูนย์ตัฟซีรเพื่อการศึกษาอัลกุรอาน (ซาอุดีอาระเบีย)",
     "language": "th"
   },
-  "version": "2026.11.21",
-  "previousVersion": "2026.11.16.2",
+  "version": "2026.12.08",
+  "previousVersion": "2026.11.21",
   "verseCount": 6236,
   "footnoteCount": 0,
-  "sha256": "481ca01092b07ee7bec7182cfb50f535d224b51194ddf0991438723f6403c5ed",
+  "sha256": "32a2fdae495b037aba3c9df8137e8a5a8ec6dfb153fc24e1037a8482ae526b96",
   "emptyTranslations": [],
   "footnoteMismatches": [],
   "embeddedLineBreaks": []

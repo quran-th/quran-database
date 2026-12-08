@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026.12.08
+
+Release notes: [releases/2026.12.08.md](releases/2026.12.08.md)
+
+### al-mukhtasar (source 4)
+
+1 verse changed, 0 footnotes changed
+
+เปลี่ยนคำ (word changed): 1, เพิ่มคำ (words added): 1
+
+4:138
+
 ## 2026.11.21
 
 Release notes: [releases/2026.11.21.md](releases/2026.11.21.md)
