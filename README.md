@@ -234,9 +234,10 @@ surah,ayah_from,ayah_to,theme_th,theme_en,status
 - **The meaning comes from the verses, not the English.** Each title was drafted by AI from the
   Arabic text and the Thai Al-Mukhtasar tafsir, using QUL's English title as a guide. Where the
   English misstates the verses, the Thai follows the verses.
-- **AI review.** Separate AI reviewers checked every title against its verses, and 279 titles were
-  corrected. Twenty difficult titles were then checked against Tafsir al-Sa'di and Tafsir Ibn
-  Kathir. Where the two read a verse differently, the title stays neutral.
+- **AI review.** Separate AI reviewers checked the titles against the Al-Mukhtasar text, and read
+  the full verses for the ones that looked doubtful. Not every range was read in full. They
+  corrected 279 titles. Twenty difficult titles were then checked against Tafsir al-Sa'di and
+  Tafsir Ibn Kathir, and where the two read a verse differently, the title stays neutral.
 - **Human review is still to come.** No title has been reviewed by a person yet, so every row is
   `ai-draft`. Reviewers will check the titles in the proofing tool at
   [contribute.quran.in.th](https://contribute.quran.in.th), and each accepted title becomes

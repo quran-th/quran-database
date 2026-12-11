@@ -16,7 +16,7 @@
     ]
   },
   "thai": {
-    "method": "AI draft from the Arabic text and the Thai Al-Mukhtasar tafsir, checked by AI reviewers against the verses; 20 difficult titles checked against Tafsir al-Sa'di and Tafsir Ibn Kathir. No title has been reviewed by a person yet.",
+    "method": "AI draft from the Arabic text and the Thai Al-Mukhtasar tafsir. AI reviewers checked the titles against Al-Mukhtasar and read the full verses for the doubtful ones; not every range was read in full. 20 difficult titles were checked against Tafsir al-Sa'di and Tafsir Ibn Kathir. No title has been reviewed by a person yet.",
     "spelling": "glossary/transliteration.csv",
     "editedIn": "contribute.quran.in.th (exported here with `npm run datasets:export` in the contribute repo)"
   },
