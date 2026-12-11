@@ -1,0 +1,31 @@
+{
+  "dataset": "ayah-themes",
+  "description": "Section titles for ranges of consecutive ayahs. English titles from QUL; Thai titles written by the Open Thai Quran Project.",
+  "source": {
+    "name": "Ayah theme",
+    "publisher": "QUL (Quranic Universal Library) by Tarteel",
+    "url": "https://qul.tarteel.ai/resources/ayah-theme/ayah-theme",
+    "downloaded": "2026-12-10",
+    "sourceUpdated": "2026-02-16",
+    "license": "Not yet confirmed (as stated on the QUL resource page)",
+    "fields": [
+      "theme",
+      "surah_number",
+      "ayah_from",
+      "ayah_to"
+    ]
+  },
+  "thai": {
+    "method": "AI draft from the Arabic text and the Thai Al-Mukhtasar tafsir, checked by AI reviewers against the verses; 20 difficult titles checked against Tafsir al-Sa'di and Tafsir Ibn Kathir. No title has been reviewed by a person yet.",
+    "spelling": "glossary/transliteration.csv",
+    "editedIn": "contribute.quran.in.th (exported here with `npm run datasets:export` in the contribute repo)"
+  },
+  "themeCount": 1049,
+  "ayahsCovered": 6200,
+  "ayahsUncovered": [
+    "2:134",
+    "40:61",
+    "54:45-55",
+    "55:56-78"
+  ]
+}

@@ -14,8 +14,13 @@ to other formats.
   listed verse by verse.
 - **A converter** produces QuranEnc, Tanzil, Quran.com and JSON formats from the canonical files.
 - **Human-reviewed text.** The translations are the publishers' own work, and a person decides
-  every correction. No text is machine-generated or machine-translated. See
+  every correction. No translation text is machine-generated or machine-translated. See
   [How the text is reviewed](#how-the-text-is-reviewed).
+- **Ayah themes and a spelling glossary.** Thai section titles for ranges of ayahs, based on
+  [QUL](https://qul.tarteel.ai) by Tarteel, and the project's list of Thai spellings for Arabic
+  terms. These are separate from the translations, and the Thai titles are AI drafts until a
+  person reviews them. See [Ayah themes](#ayah-themes) and
+  [Transliteration glossary](#transliteration-glossary).
 
 ## Translations
 
@@ -34,6 +39,9 @@ releases/<version>.md    release notes for that release
 CHANGELOG.md             one short section per release, newest first
 scripts/convert.mjs      converts the canonical files into other formats
 scripts/bundle.mjs       rebuilds the whole translation as one CSV per source (the release asset)
+ayah-themes/ayah-themes.csv   Thai and English section titles for ranges of ayahs
+ayah-themes/meta.json         source, credit, licence status and coverage of the themes
+glossary/transliteration.csv  the project's Thai spelling for Arabic names and terms
 ```
 
 ## Following changes
@@ -178,9 +186,107 @@ node scripts/convert.mjs --to json --source king-fahd --plain
 The output is deterministic: the same canonical files always give the same bytes. For Tanzil, the
 converter prints the verses it adjusted.
 
+## Ayah themes
+
+`ayah-themes/ayah-themes.csv` gives each range of consecutive ayahs a short title, such as a
+section heading in a reader. There are 1049 themes, and they cover 6200 of the 6236 ayahs.
+
+### Credit
+
+The ranges and English titles come from the **Ayah theme** dataset of
+[QUL (Quranic Universal Library) by Tarteel](https://qul.tarteel.ai/resources/ayah-theme/ayah-theme).
+Thanks to Tarteel and the QUL contributors for publishing it. When you use this file, credit QUL by
+Tarteel for the ranges and English titles, and the Open Thai Quran Project for the Thai titles.
+
+QUL's page for this dataset states its licence as **"Not yet confirmed"**, and QUL asks users to
+check each resource's licence. The repository's MIT licence covers the Thai titles and this
+repository's own work. It does not cover QUL's English titles: their licence is whatever QUL
+confirms.
+
+### Columns
+
+| Column | Type | Description |
+|--------|------|-------------|
+| `surah` | integer, 1–114 | Surah number |
+| `ayah_from` | integer | First ayah of the range |
+| `ayah_to` | integer | Last ayah of the range, inclusive |
+| `theme_th` | string | Thai title, written by the project |
+| `theme_en` | string | English title, exactly as QUL publishes it |
+| `status` | `ai-draft` or `reviewed` | `reviewed` once a person has accepted the Thai title |
+
+```csv
+surah,ayah_from,ayah_to,theme_th,theme_en,status
+1,1,7,สรรเสริญอัลลอฮฺและขอทางนำสู่หนทางที่เที่ยงตรง,Supplication to Allah for guidance taught by Allah Himself,ai-draft
+```
+
+- **Order and ranges:** rows are sorted by surah, then `ayah_from`. Ranges never overlap.
+- **Uncovered ayahs:** 2:134, 40:61, 54:45–55 and 55:56–78 have no theme in the QUL data. They are
+  left without one and not filled in. `meta.json` lists them.
+- **Changes from the QUL file:** every QUL row appears twice in its download, so the duplicates are
+  removed. QUL's `keywords` column holds cut-off word stems (for example `Supplic`), so it is
+  dropped, and its `total_ayahs` column follows from the range.
+
+### How the Thai titles were written
+
+> ชื่อหัวข้อภาษาไทยเป็นฉบับร่างที่เขียนด้วย AI และยังไม่ผ่านการตรวจโดยมนุษย์ (`status = ai-draft`)
+> ไม่ใช่คำแปลอัลกุรอานหรือตัฟซีร
+
+- **The meaning comes from the verses, not the English.** Each title was drafted by AI from the
+  Arabic text and the Thai Al-Mukhtasar tafsir, using QUL's English title as a guide. Where the
+  English misstates the verses, the Thai follows the verses.
+- **AI review.** Separate AI reviewers checked every title against its verses, and 279 titles were
+  corrected. Twenty difficult titles were then checked against Tafsir al-Sa'di and Tafsir Ibn
+  Kathir. Where the two read a verse differently, the title stays neutral.
+- **Human review is still to come.** No title has been reviewed by a person yet, so every row is
+  `ai-draft`. Reviewers will check the titles in the proofing tool at
+  [contribute.quran.in.th](https://contribute.quran.in.th), and each accepted title becomes
+  `reviewed`.
+- **Spelling** follows the [transliteration glossary](#transliteration-glossary).
+
+### `ayah-themes/meta.json`
+
+| Field | Description |
+|-------|-------------|
+| `source` | QUL dataset name, publisher, URL, download date, QUL's last update and its stated licence |
+| `thai` | How the Thai titles are written and reviewed, and where they are edited |
+| `themeCount`, `ayahsCovered` | Number of themes and number of ayahs they cover |
+| `ayahsUncovered` | Ayahs without a theme, as `surah:ayah` or `surah:from-to` |
+
+## Transliteration glossary
+
+`glossary/transliteration.csv` is the project's single list of how Arabic names and terms are
+written in Thai, for example อัลลอฮฺ, เราะซูล and มักกะฮฺ. It applies to text the project writes
+itself, such as the ayah themes. The two translations under `data/` keep their publishers'
+spelling, so the glossary does not change them.
+
+- **Style:** it follows the Al-Mukhtasar translation, with pinthu (ฺ) on final Arabic consonants
+  (ฮฺ, อฺ, บฺ). The one exception is เราะซูล for the Messenger. Thai words are preferred over
+  transliteration where Al-Mukhtasar uses them: ผู้ตั้งภาคี, not มุชริกีน, and ปรโลก, not
+  อาคิเราะฮฺ.
+- **One spelling for each term.** A variant spelling is listed as a mistake to avoid. Pinthu (ฺ,
+  U+0E3A) and the silent mark (์, U+0E4C) are different characters, so อัลลอฮ์ is a variant of
+  อัลลอฮฺ.
+
+| Column | Description |
+|--------|-------------|
+| `thai` | The spelling to use |
+| `arabic` | The Arabic term (`\|`-separated when several map to one Thai word) |
+| `english` | English names and spellings, `\|`-separated |
+| `variants` | Spellings not to use, `\|`-separated |
+| `kind` | `transliteration`: the Arabic word written in Thai. `preferred-thai`: a Thai word used instead of a transliteration |
+| `category` | Grouping, such as `prophet`, `place`, `worship` or `law` |
+| `note` | Why this form was chosen, and how each source spells it |
+
+**Changing an entry.** Terms are edited in the glossary page at
+[contribute.quran.in.th](https://contribute.quran.in.th) and exported here, so propose new terms or
+changes there, or in an issue.
+
 ## How the text is reviewed
 
-> ข้อความทั้งหมดในคลังข้อมูลนี้เป็นงานแปลของมนุษย์ และทุกการแก้ไขผ่านการตรวจและตัดสินโดยมนุษย์
+This section covers the translations in `data/`. The ayah themes are reviewed separately; see
+[How the Thai titles were written](#how-the-thai-titles-were-written).
+
+> ข้อความคำแปลทั้งหมดใน `data/` เป็นงานแปลของมนุษย์ และทุกการแก้ไขผ่านการตรวจและตัดสินโดยมนุษย์
 > ไม่มีข้อความใดสร้างหรือแปลด้วยเครื่อง
 
 - **The base text is a human translation.** Each translation is its publisher's Thai text, published
@@ -224,3 +330,7 @@ from the production database, outside this repository. Each release is one commi
 The translations are the work of their publishers, the King Fahd Complex for the Printing of the
 Holy Quran and the Tafsir Center for Quranic Studies. When you use or republish the texts, credit
 the publisher of each one.
+
+The ayah ranges and English titles in `ayah-themes/` are from
+[QUL by Tarteel](https://qul.tarteel.ai/resources/ayah-theme/ayah-theme). Their licence is as QUL
+states it, currently "Not yet confirmed", and not MIT. Credit QUL by Tarteel when you use them.

@@ -1,0 +1,147 @@
+thai,arabic,english,variants,kind,category,note
+อัลลอฮฺ,الله,Allah,อัลลอฮ์|อัลลอฮ|อัลลัอฮ,transliteration,divine,
+พระผู้อภิบาล,رب,Rabb|Lord|Sustainer,,preferred-thai,divine,Mukhtasar's word for Rabb; พระเจ้า is for God/ilah
+เราะซูล,رسول,Rasool|Messenger,รอซูล|ร่อซูล|รสูล|รซูล,transliteration,person,project choice; both sources differ (KF ร่อซูล; Mukhtasar รอซูล)
+นบี,نبي,Prophet,นะบี,transliteration,person,KF uses นะบี
+มลาอิกะฮฺ,ملائكة,Angel|Angels,มะลาอิกะฮ์|มลาอิกะฮ์|มะลาอิกะฮฺ|มะลัก,transliteration,unseen,
+ญิน,جن,Jinn,,transliteration,unseen,
+ชัยฏอน,شيطان,Shaitan|Satan,ชัยฎอน|ซาตาน,transliteration,unseen,
+อิบลีส,إبليس,Iblees|Iblis,,transliteration,unseen,
+ญิบรีล,جبريل,Gabriel|Jibreel,ญิบรออีล,transliteration,unseen,
+อัลกุรอาน,القرآن,Al-Quran|Quran,อัล-กุรอาน|อัลกรุอาน,transliteration,scripture,
+เตารอต,التوراة,Torah|Taurat,เตารอฮ์|เตารอตฺ|อัตเตารอฮ์,transliteration,scripture,
+อินญีล,الإنجيل,Gospel|Injeel,อินญิล,transliteration,scripture,
+ซะบูร,الزبور,Zabur|Psalms,ซะบูรฺ,transliteration,scripture,
+โองการ,آية,Ayah|Verse,อายะฮฺ|อายะฮ์|อายัต,preferred-thai,scripture,Mukhtasar uses โองการ (263) far more than อายะฮฺ; fixed names keep their form (อายะตุลกุรซียฺ)
+ซูเราะฮฺ,سورة,Surah,ซูเราะฮ์|สูเราะฮ์,transliteration,scripture,
+อายะตุลกุรซียฺ,آية الكرسي,Ayat-al-Kursi,อายะตุลกุรซีย์|อายะตุลกุรสีย์,transliteration,scripture,
+อิสลาม,الإسلام,Islam|Al-Islam,,transliteration,religion,
+มุสลิม,مسلم,Muslim,,transliteration,religion,
+ศรัทธา,إيمان,Iman|Faith|Belief,อีมาน|อิมาน,preferred-thai,religion,
+ผู้ศรัทธา,مؤمنون,Believer|Believers,มุอ์มิน|มุอ์มินีน,preferred-thai,religion,
+ผู้ปฏิเสธศรัทธา,كافرون,Unbeliever|Disbeliever|Kafir,กาฟิร|กาเฟร,preferred-thai,religion,
+การปฏิเสธศรัทธา,كفر,Kufr|Disbelief,กุฟร์|กุฟรฺ|กุฟุร,preferred-thai,religion,
+การตั้งภาคี,شرك,Shirk|Polytheism,ชิริก|ชิรก์,preferred-thai,religion,
+ผู้ตั้งภาคี,مشركون,Mushrikin|Pagans|Polytheists,มุชริกีน|มุชรีกีน|มุชริก,preferred-thai,religion,Mukhtasar uses ผู้ตั้งภาคี far more than มุชริกีน
+ผู้กลับกลอก,منافقون,Hypocrite|Hypocrites,มุนาฟิกีน|มุนาฟิก|พวกกลับกลอก,preferred-thai,religion,
+ความยำเกรง,تقوى,Taqwa|God-consciousness,ตักวา,preferred-thai,religion,
+ศาสนา,دين,Deen|Religion,,preferred-thai,religion,ดีน is acceptable inside a fixed phrase such as ดีนุลอิสลาม
+ชะรีอะฮฺ,شريعة,Shariah,ชะรีอะฮ์,transliteration,religion,
+ละหมาด,صلاة,Salah|Prayer,ศ็อลาฮ์|นมาซ,transliteration,worship,
+ละหมาดตะฮัจญุด,تهجد,Tahajjud,,transliteration,worship,
+ซะกาต,زكاة,Zakah|Az-Zakah,ซะกาฮ์,transliteration,worship,
+ศ็อดเกาะฮฺ,صدقة,Charity|Sadaqah,ศ็อดเกาะฮ์|เศาะดะเกาะฮ์,transliteration,worship,
+การถือศีลอด,صيام,Fasting|Sawm,,preferred-thai,worship,
+เราะมะฎอน,رمضان,Ramadhan|Ramadan,รอมฎอน|รอมะฎอน,transliteration,worship,
+ฮัจญ์,حج,Hajj|Pilgrimage,หัจญ์,transliteration,worship,
+อุมเราะฮฺ,عمرة,Umrah,อุมเราะฮ์,transliteration,worship,
+อิหฺรอม,إحرام,Ihram,อิห์รอม|เอี๊ยะห์รอม,transliteration,worship,Mukhtasar text has อิห์รอม once; pinthu form follows the project rule
+ตะยัมมุม,تيمم,Tayammum,,transliteration,worship,
+กิบลัต,قبلة,Qiblah,กิบละฮ์|กิบละฮฺ,transliteration,worship,
+ดุอาอฺ,دعاء,Supplication|Dua,ดุอา|ดุอาอ์,transliteration,worship,use การวิงวอนขอ when the title is a plain description
+ญิฮาด,جهاد,Jihad,,transliteration,law,
+อิดดะฮฺ,عدة,Iddat|Iddah,อิดดะฮ์,transliteration,law,
+ซิฮาร,ظهار,Zihar,ซิฮารฺ|ษิฮาร,transliteration,law,
+กัฟฟาเราะฮฺ,كفارة,Kaffarah|Expiation,กัฟฟาเราะฮ์,transliteration,law,
+มะหฺรอม,محرم,Mahram,มะห์รอม,transliteration,law,
+ฮิญาบ,حجاب,Hijab,หิญาบ,transliteration,law,
+บัยอะฮฺ,بيعة,Bai'ah|Pledge,บัยอะฮ์,transliteration,law,
+ฮะลาล,حلال,Halal|Lawful,หะลาล,transliteration,law,
+ฮะรอม,حرام,Haram|Forbidden,หะรอม,transliteration,law,
+มุบาฮะละฮฺ,مباهلة,Mubahla,มุบาฮะละฮ์,transliteration,law,
+วันกิยามะฮฺ,يوم القيامة,Day of Judgement|Day of Resurrection|Doomsday,วันกิยามะฮ์|วันพิพากษา,transliteration,hereafter,
+ปรโลก,الآخرة,Hereafter|Akhirah,อาคิเราะฮ์|อาคิเราะฮฺ|โลกหน้า,preferred-thai,hereafter,most frequent form in Mukhtasar
+สวรรค์,الجنة,Paradise|Jannah,ญันนะฮฺ|ญันนะฮ์,preferred-thai,hereafter,
+นรก,النار|جهنم,Hell|Hell-Fire,,preferred-thai,hereafter,ญะฮันนัม stays when the Arabic name itself is meant
+ลัยละตุลก็อดรฺ,ليلة القدر,Layla-tul-Qadr|Night of Decree,ลัยละตุลก็อดร์|คืนอัลก็อดร์,transliteration,time,
+มุฮัมมัด,محمد,Muhammad,มุหัมมัด|โมฮัมหมัด,transliteration,prophet,
+อะหฺมัด,أحمد,Ahmed|Ahmad,อะห์มัด,transliteration,prophet,
+อาดัม,آدم,Adam,อาดำ,transliteration,prophet,
+เฮาวาอฺ,حواء,Eve|Hawwa,เฮาวาอ์|ฮาวาอ์|เฮาวา,transliteration,person,
+นูฮฺ,نوح,Nuh|Noah,นูห์|นุห์|นูฮ์|นูหฺ,transliteration,prophet,Mukhtasar form
+อิดรีส,إدريس,Idris,อิดริส,transliteration,prophet,
+ฮูด,هود,Hud,ฮูดฺ,transliteration,prophet,
+ศอและฮฺ,صالح,Saleh|Salih,ศอลิห์|ศอลิหฺ|ซอลิห์,transliteration,prophet,Mukhtasar's dominant form
+อิบรอฮีม,إبراهيم,Ibrahim|Abraham,,transliteration,prophet,
+อิสมาอีล,إسماعيل,Isma'il|Ishmael,อิสมาแอล,transliteration,prophet,
+อิสฮาก,إسحاق,Ishaq|Isaac,อิสหาก|อิสฮาค,transliteration,prophet,
+ยะอฺกูบ,يعقوب,Ya'qoob|Jacob,ยะอ์กูบ|ยะกูบ,transliteration,prophet,
+ยูซุฟ,يوسف,Yusuf|Joseph,ยูสุฟ,transliteration,prophet,
+ลูฏ,لوط,Lut|Lot,ลูฎ|ลูต,transliteration,prophet,
+ชุอัยบฺ,شعيب,Shu'aib,ชุอัยบ์|ชุเอบ,transliteration,prophet,
+อัยยูบ,أيوب,Ayub|Job,,transliteration,prophet,
+ซุลกิฟลฺ,ذو الكفل,Zulkifl|Dhul-Kifl,ซุลกิฟลิ|ซุลกิฟลี|ซุลกิฟล์,transliteration,prophet,not in either source; follows the pinthu rule
+มูซา,موسى,Musa|Moses,,transliteration,prophet,
+ฮารูน,هارون,Haroon|Aaron,,transliteration,prophet,
+ดาวูด,داود,Dawood|David,ดาวู๊ด|ดาวุด,transliteration,prophet,
+สุลัยมาน,سليمان,Sulaiman|Solomon,สุไลมาน|ซุลัยมาน,transliteration,prophet,
+อิลยาส,إلياس,Elia|Ilyas,,transliteration,prophet,
+อัลยะสะอฺ,اليسع,Al-Yasa|Elisha,,transliteration,prophet,
+ยูนุส,يونس,Yunus|Jonah,ยูนูส,transliteration,prophet,
+ซะกะรียา,زكريا,Zakariya,,transliteration,prophet,
+ยะฮฺยา,يحيى,Yahya|John,ยะห์ยา|ยะฮ์ยา,transliteration,prophet,
+อีซา,عيسى,Isa|Jesus,,transliteration,prophet,
+อัลมะซีฮฺ,المسيح,Messiah|Al-Masih,อัลมะซีห์,transliteration,prophet,
+มัรยัม,مريم,Maryem|Mary,,transliteration,person,
+ลุกมาน,لقمان,Luqman,,transliteration,person,
+ซุลก็อรนัยนฺ,ذو القرنين,Zul-Qarnain,ซุลก็อรนัยน์|ซุลกอรนัยน์,transliteration,person,
+อัลคิฎรฺ,الخضر,Khizer|Khidr,ค็อฎิร|คิฎิร|อัลค็อฎิร,transliteration,person,not named in either source; reviewers to confirm
+อุซัยรฺ,عزير,Azra|Uzair|Ezra,อุซัยร์,transliteration,person,
+ฏอลูต,طالوت,Talut|Saul,ตอลูต,transliteration,person,
+ญาลูต,جالوت,Jalut|Goliath,,transliteration,person,
+ฟิรเอานฺ,فرعون,Fir'on|Pharaoh,ฟิรเอาน์|ฟิรเอาวน์|ฟาโรห์,transliteration,person,
+ฮามาน,هامان,Haman,,transliteration,person,
+กอรูน,قارون,Qarun|Korah,การูน,transliteration,person,
+ซามิรียฺ,السامري,Samiri,ซามิรีย์|ซามิรี,transliteration,person,
+นัมรูด,نمرود,Namrud|Nimrod,,transliteration,person,
+เซด,زيد,Zaid,ซัยด์,transliteration,person,Mukhtasar's form for Zaid bin Harithah
+บนีอิสรออีล,بنو إسرائيل,Children of Israel|Israelites,บะนีอิสรออีล|บนีอิสรออิล,transliteration,people,
+ชาวยิว,اليهود,Jew|Jews|Jewish,ยะฮูดี|ยะฮูด,preferred-thai,people,
+ชาวคริสต์,النصارى,Christian|Christians,นะศอรอ|คริสเตียน,preferred-thai,people,
+อ๊าด,عاد,A'd|Ad,,transliteration,people,
+ษะมูด,ثمود,Thamud,ซะมูด,transliteration,people,Mukhtasar mostly ษะมูด
+ชาวมัดยัน,مدين,Madyan,,transliteration,people,
+ซะบะอฺ,سبأ,Saba|Sheba,ซะบะอ์|สะบะอ์,transliteration,people,
+กุเรช,قريش,Qureysh|Quraysh,กุร็อยชฺ|กุร็อยช์,transliteration,people,Mukhtasar mostly กุเรช
+อันศอร,الأنصار,Ansar,อันซอร|อันศ็อร,transliteration,people,
+มุฮาญิรีน,المهاجرون,Muhajirin|Emigrants,มุฮาญิรูน,transliteration,people,
+บนูอันนะฎีร,بنو النضير,Banu Al-Nadir,บะนูนะฎีร|บนูนะฎีร,transliteration,people,
+มักกะฮฺ,مكة,Makkah|Mecca,มักกะฮ์|มักกะห์|เมกกะ,transliteration,place,
+มะดีนะฮฺ,المدينة,Madinah,มะดีนะฮ์|มะดีนะห์,transliteration,place,
+กะอฺบะฮฺ,الكعبة,Ka'bah,กะอ์บะฮ์|กะอบะฮ์,transliteration,place,
+มัสยิดอัลฮะรอม,المسجد الحرام,Masjid-al-Haram,มัสญิดิลหะรอม|มัสญิดอัลหะรอม|มัสยิดิลหะรอม|มัสญิดิลฮะรอม,transliteration,place,
+มัสยิด,مسجد,Masjid|Masajid|Mosque,มัสญิด,transliteration,place,
+มัสยิดฎิรอรฺ,مسجد الضرار,Masjid-e-Zirar,มัสยิดฎิรอร์,transliteration,place,
+เศาะฟา,الصفا,Safa,ศอฟา,transliteration,place,
+มัรวะฮฺ,المروة,Marwah,มัรวะฮ์,transliteration,place,
+ภูเขาฏูร,الطور,Mount Tur|Tur,ภูเขาฏูรฺ,transliteration,place,
+ฏุวา,طوى,Tuwa,,transliteration,place,
+อัลอะอฺรอฟ,الأعراف,A'raf,อัลอะอ์รอฟ,transliteration,place,
+อัลฮิจรฺ,الحجر,Hijr,อัลฮิจร์,transliteration,place,
+อียิปต์,مصر,Egypt,,preferred-thai,place,
+สงครามบะดัร,بدر,Battle of Badr|Badr,บัดรฺ|บัดร์,transliteration,event,Mukhtasar mostly บะดัร
+สงครามอุฮุด,أحد,Battle of Uhud|Uhud,อุหุด,transliteration,event,
+ฮุดัยบิยะฮฺ,الحديبية,Hudeybiyah|Hudaybiyyah,ฮุดัยบียะฮฺ|ฮุดัยบิยะฮ์,transliteration,event,
+ค็อยบัร,خيبر,Khayber,คัยบัร,transliteration,event,
+สงครามค็อนดัก,الخندق,Battle of the Trench|Trench,คอนดัก,transliteration,event,
+อัลลาต,اللات,Lat,,transliteration,idol,
+อัลอุซซา,العزى,Uzza,,transliteration,idol,
+มะนาต,مناة,Manat,มะนาฮ์,transliteration,idol,
+ชาวคัมภีร์,أهل الكتاب,People of the Book,อะฮฺลุลกิตาบ,preferred-thai,people,Mukhtasar form
+อัลฟาติฮะฮฺ,الفاتحة,Al-Fatihah,ฟาติฮะฮ์|อัลฟาติฮะฮ์,transliteration,scripture,
+อัลฟุรกอน,الفرقان,Al-Furqan|Criterion,อัลฟุรกอนฺ,transliteration,scripture,Mukhtasar form
+สุญูด,سجود,Prostration|Sajdah,สุญุด,transliteration,worship,Mukhtasar form
+มะฮัร,مهر,Dowry|Mahr,สินสอด|มะฮัรฺ,transliteration,law,Mukhtasar uses both มะฮัร (15) and สินสอด (13); project picks มะฮัร
+ซินา,زنا,Zina|Fornication|Adultery,การผิดประเวณี|ซินาอ์,transliteration,law,Mukhtasar form (20 vs 14)
+อามานะฮฺ,الأمانة,Trust|Amanah,อะมานะฮ์|อามานะฮ์,transliteration,religion,
+ญาฮิลียะฮฺ,الجاهلية,Jahiliyyah|Ignorance,ญาฮิลียะฮ์,transliteration,time,
+บินยามีน,بنيامين,Benjamin,เบนยามิน,transliteration,person,Mukhtasar 12:65
+อบูละฮับ,أبو لهب,Abu Lahab,อบูละฮับฺ|อะบูละฮับ,transliteration,person,Mukhtasar 111:1 (no pinthu)
+นกฮุดฮุด,الهدهد,Hoopoe,,transliteration,animal,Mukhtasar form
+ชาวถ้ำ,أصحاب الكهف,Companions of the Cave,อัศฮาบุลกะฮฺฟิ,preferred-thai,people,Mukhtasar form
+วะฮียฺ,وحي,Revelation|Wahy,วะฮีย์|วะฮยู,transliteration,scripture,Mukhtasar form
+ชะฟาอะฮฺ,شفاعة,Intercession|Shafa'ah,ชะฟาอะฮ์,transliteration,hereafter,Mukhtasar form
+อัลญิซยะฮฺ,الجزية,Jizyah,ญิซยะฮ์|อัลญิซยะฮ์,transliteration,law,Mukhtasar 9:29
+สงครามฮุนัยนฺ,حنين,Battle of Hunayn|Hunayn,ฮุนัยน์,transliteration,event,Mukhtasar 9:25
+มัสยิดอัลอักซอ,المسجد الأقصى,Al-Masjid al-Aqsa,มัสญิดอัลอักศอ|มัสยิดอัลอักศอ,transliteration,place,Mukhtasar also writes มัสยิดบัยตุลมักดิส
+ท่านหญิงอาอิชะฮฺ,عائشة,Aisha,อาอิชะห์|อาอีชะฮ์|ไอชะฮ์,transliteration,person,Mukhtasar 24:11
