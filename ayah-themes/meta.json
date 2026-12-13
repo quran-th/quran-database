@@ -1,6 +1,6 @@
 {
   "dataset": "ayah-themes",
-  "description": "Section titles for ranges of consecutive ayahs. English titles from QUL; Thai titles written by the Open Thai Quran Project.",
+  "description": "Section titles for ranges of consecutive ayahs. Ayah ranges and English titles from QUL; Thai titles written by the Open Thai Quran Project team.",
   "source": {
     "name": "Ayah theme",
     "publisher": "QUL (Quranic Universal Library) by Tarteel",
