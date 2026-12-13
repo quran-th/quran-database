@@ -216,7 +216,7 @@ confirms.
 
 ```csv
 surah,ayah_from,ayah_to,theme_th,theme_en,status
-1,1,7,สรรเสริญอัลลอฮฺและขอทางนำสู่หนทางที่เที่ยงตรง,Supplication to Allah for guidance taught by Allah Himself,reviewed
+1,1,7,สรรเสริญอัลลอฮฺและขอทางนำสู่หนทางที่เที่ยงตรง,Supplication to Allah for guidance taught by Allah Himself,ai-draft
 ```
 
 - **Order and ranges:** rows are sorted by surah, then `ayah_from`. Ranges never overlap.
@@ -229,7 +229,7 @@ surah,ayah_from,ayah_to,theme_th,theme_en,status
 ### How the Thai titles were written
 
 > ชื่อหัวข้อภาษาไทยเรียบเรียงโดยทีมโครงการ ส่วนช่วงอายะห์อ้างอิงจาก Quranic Universal Library (QUL)
-> (`status = reviewed`) ไม่ใช่คำแปลอัลกุรอานหรือตัฟซีร
+> ไม่ใช่คำแปลอัลกุรอานหรือตัฟซีร
 
 - **The meaning comes from the verses, not the English.** Each title was first drafted by AI from the
   Arabic text and the Thai Al-Mukhtasar tafsir, using QUL's English title as a guide. Where the
@@ -238,9 +238,9 @@ surah,ayah_from,ayah_to,theme_th,theme_en,status
   the full verses for the ones that looked doubtful. Not every range was read in full. They
   corrected 279 titles. Twenty difficult titles were then checked against Tafsir al-Sa'di and
   Tafsir Ibn Kathir, and where the two read a verse differently, the title stays neutral.
-- **Team review.** The project team reviewed and accepted every title, so every row is `reviewed`.
-  Later fixes are made in the proofing tool at
-  [contribute.quran.in.th](https://contribute.quran.in.th).
+- **Status.** No title has been marked `reviewed` yet, so every row is `ai-draft`. Reviewers check
+  the titles in the proofing tool at [contribute.quran.in.th](https://contribute.quran.in.th), and
+  each accepted title becomes `reviewed`.
 - **Spelling** follows the [transliteration glossary](#transliteration-glossary).
 
 ### `ayah-themes/meta.json`
