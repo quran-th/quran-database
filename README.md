@@ -216,7 +216,7 @@ confirms.
 
 ```csv
 surah,ayah_from,ayah_to,theme_th,theme_en,status
-1,1,7,สรรเสริญอัลลอฮฺและขอทางนำสู่หนทางที่เที่ยงตรง,Supplication to Allah for guidance taught by Allah Himself,ai-draft
+1,1,7,การสรรเสริญอัลลอฮฺและการขอทางที่เที่ยงตรง,Supplication to Allah for guidance taught by Allah Himself,ai-draft
 ```
 
 - **Order and ranges:** rows are sorted by surah, then `ayah_from`. Ranges never overlap.
@@ -231,13 +231,20 @@ surah,ayah_from,ayah_to,theme_th,theme_en,status
 > ชื่อหัวข้อภาษาไทยเรียบเรียงโดยทีมโครงการ ส่วนช่วงอายะห์อ้างอิงจาก Quranic Universal Library (QUL)
 > ไม่ใช่คำแปลอัลกุรอานหรือตัฟซีร
 
-- **The meaning comes from the verses, not the English.** Each title was first drafted by AI from the
-  Arabic text and the Thai Al-Mukhtasar tafsir, using QUL's English title as a guide. Where the
-  English misstates the verses, the Thai follows the verses.
-- **AI review.** Separate AI reviewers checked the titles against the Al-Mukhtasar text, and read
-  the full verses for the ones that looked doubtful. Not every range was read in full. They
-  corrected 279 titles. Twenty difficult titles were then checked against Tafsir al-Sa'di and
-  Tafsir Ibn Kathir, and where the two read a verse differently, the title stays neutral.
+- **Written from the verses, without QUL's English.** In December 2026 every title was rewritten
+  from the Arabic text and the Thai Al-Mukhtasar tafsir. The writers did not see QUL's English
+  titles or the earlier Thai drafts, and Sahih International was used only to check the meaning.
+  QUL supplies the ayah ranges.
+- **Tafsir checks.** 353 ranges with disputed readings, rulings, unclear story details, Allah's
+  attributes or several topics were checked against Tafsir Ibn Kathir, Tafsir al-Sa'di, Tafsir
+  al-Qurtubi and Al-Mukhtasar. Where they read a verse differently, the title stays neutral, unless
+  the team chose the reading of the majority. The quotes and page references are kept in the
+  project's review notes.
+- **Conventions.** Titles are headings, not summaries. Commands are written as คำสั่งให้… and
+  prohibitions as การห้าม…. Prophets are named with นบี, and Prophet Muhammad without his name is
+  ท่านนบี. Allah's speech is ทรงตรัส, and no title uses other palace words or names an attribute of
+  Allah. A separate review checked every title against these conventions, and the project team
+  chose the final wording of the titles it questioned.
 - **Status.** No title has been marked `reviewed` yet, so every row is `ai-draft`. Reviewers check
   the titles in the proofing tool at [contribute.quran.in.th](https://contribute.quran.in.th), and
   each accepted title becomes `reviewed`.

@@ -53,7 +53,7 @@ thai,arabic,english,variants,kind,category,note
 ปรโลก,الآخرة,Hereafter|Akhirah,อาคิเราะฮ์|อาคิเราะฮฺ|โลกหน้า,preferred-thai,hereafter,most frequent form in Mukhtasar
 สวรรค์,الجنة,Paradise|Jannah,ญันนะฮฺ|ญันนะฮ์,preferred-thai,hereafter,
 นรก,النار|جهنم,Hell|Hell-Fire,,preferred-thai,hereafter,ญะฮันนัม stays when the Arabic name itself is meant
-ลัยละตุลก็อดรฺ,ليلة القدر,Layla-tul-Qadr|Night of Decree,ลัยละตุลก็อดร์|คืนอัลก็อดร์,transliteration,time,
+ลัยละตุลก็อดรฺ,ليلة القدر,Layla-tul-Qadr|Night of Decree,ลัยละตุลก็อดร์|คืนอัลก็อดร์|คืนอัลก็อดรฺ,transliteration,time,
 มุฮัมมัด,محمد,Muhammad,มุหัมมัด|โมฮัมหมัด,transliteration,prophet,
 อะหฺมัด,أحمد,Ahmed|Ahmad,อะห์มัด,transliteration,prophet,
 อาดัม,آدم,Adam,อาดำ,transliteration,prophet,
@@ -95,7 +95,7 @@ thai,arabic,english,variants,kind,category,note
 ซามิรียฺ,السامري,Samiri,ซามิรีย์|ซามิรี,transliteration,person,
 นัมรูด,نمرود,Namrud|Nimrod,,transliteration,person,
 เซด,زيد,Zaid,ซัยด์,transliteration,person,Mukhtasar's form for Zaid bin Harithah
-บนีอิสรออีล,بنو إسرائيل,Children of Israel|Israelites,บะนีอิสรออีล|บนีอิสรออิล,transliteration,people,
+วงศ์วานอิสรออีล,بنو إسرائيل,Children of Israel|Israelites,บนีอิสรออีล|บะนีอิสรออีล|บนีอิสรออิล,transliteration,people,Owner choice 2026-12-13; King Fahd uses วงศ์วานอิสรออีล
 ชาวยิว,اليهود,Jew|Jews|Jewish,ยะฮูดี|ยะฮูด,preferred-thai,people,
 ชาวคริสต์,النصارى,Christian|Christians,นะศอรอ|คริสเตียน,preferred-thai,people,
 อ๊าด,عاد,A'd|Ad,,transliteration,people,
@@ -145,3 +145,4 @@ thai,arabic,english,variants,kind,category,note
 สงครามฮุนัยนฺ,حنين,Battle of Hunayn|Hunayn,ฮุนัยน์,transliteration,event,Mukhtasar 9:25
 มัสยิดอัลอักซอ,المسجد الأقصى,Al-Masjid al-Aqsa,มัสญิดอัลอักศอ|มัสยิดอัลอักศอ,transliteration,place,Mukhtasar also writes มัสยิดบัยตุลมักดิส
 ท่านหญิงอาอิชะฮฺ,عائشة,Aisha,อาอิชะห์|อาอีชะฮ์|ไอชะฮ์,transliteration,person,Mukhtasar 24:11
+อัลเกาซัร,الكوثر,Al-Kawthar,อัลเกาษัร|อัลเกาษัรฺ,transliteration,place,Mukhtasar 108:1

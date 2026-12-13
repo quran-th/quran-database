@@ -16,7 +16,7 @@
     ]
   },
   "thai": {
-    "method": "Written by the Open Thai Quran Project team; the ayah ranges come from QUL. First drafts were made with AI from the Arabic text and the Thai Al-Mukhtasar tafsir, AI reviewers checked them against Al-Mukhtasar, and 20 difficult titles were checked against Tafsir al-Sa'di and Tafsir Ibn Kathir. No title has been marked reviewed yet, so every row is ai-draft. The titles are not a translation of the Quran or a tafsir.",
+    "method": "Written by the Open Thai Quran Project team; the ayah ranges come from QUL. In December 2026 every title was rewritten from the Arabic text and the Thai Al-Mukhtasar tafsir without QUL's English titles, with Sahih International as a meaning check. 353 complex ranges were checked against Tafsir Ibn Kathir, al-Sa'di, al-Qurtubi and Al-Mukhtasar, and every title was reviewed against the project's title conventions. No title has been marked reviewed yet, so every row is ai-draft. The titles are not a translation of the Quran or a tafsir.",
     "spelling": "glossary/transliteration.csv",
     "editedIn": "contribute.quran.in.th (exported here with `npm run datasets:export` in the contribute repo)"
   },
